@@ -1,0 +1,24 @@
+<li class="dropdown">
+          <a>Socials<img src="assets/icons/arrow-down.svg" alt="arrow" class="arrow"></a>
+          <ul class="dropdown-menu">
+            <li>
+              <a href="https://www.instagram.com/oliviajoyfabre/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/icons/logo-instagram.svg" alt="Instagram" class="social-media">Instagram</a>
+            </li>
+
+            <li>
+              <a href="https://www.youtube.com/@OliviaJoyFabre" target="_blank" rel="noopener noreferrer">
+                <img src="assets/icons/logo-youtube.svg" alt="YouTube" class="social-media">YouTube</a>
+            </li>
+
+            <li>
+              <a href="https://www.tiktok.com/@oliviajoyfabrecoloring" target="_blank" rel="noopener noreferrer">
+                <img src="assets/icons/logo-tiktok.svg" alt="TikTok" class="social-media">TikTok</a>
+            </li>
+
+            <li>
+              <a href="https://ar.pinterest.com/oliviajoyfabre/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/icons/logo-pinterest.svg" alt="Pinterest" class="social-media">Pinterest</a>
+            </li>
+          </ul>
+        </li>
