@@ -303,11 +303,11 @@ hr {
   transition: transform 0.3s ease;
 }
 
-/*
+
 .product-image:hover img {
   transform: scale(1.08);
 }
-*/
+
 .products-btn {
   display: inline-block;
   font-size: 18px;
